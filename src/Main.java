@@ -8,5 +8,6 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("BIT504 Assessment 2 - Task 9");
         System.out.println("Version control demonstration.");
+        System.out.println("Adding a friendly greeting from feature/greeting branch.");
     }
 }
